@@ -33,14 +33,6 @@ The notebook samples 500 videos per subset (2,000 total) and uses 200 (50 per su
   - Threshold on score: below threshold → **Real**, above → **Fake**
   - Threshold can be tuned (e.g. by validation) to target ~70% accuracy
 
-## Original notebook
-
-The code was originally uploaded and the model was trained on **Kaggle**:
-
-- **[FakeAVCeleb + AVAD — Kaggle Notebook](https://www.kaggle.com/code/ggtejas/fakeavceleb-avad/notebook)**
-
-This repo contains a copy of that notebook for local use and reference.
-
 ## Project structure
 
 ```
@@ -49,10 +41,6 @@ deepfake_AVAD/
 └── fakeavceleb-avad.ipynb   # Data prep, preprocessing, model load, inference, evaluation
 ```
 
-The notebook expects:
-
-- **FakeAVCeleb** data at a path like `/kaggle/input/fakecelebav/FakeAVCeleb_v1.2/`
-- **AVAD/sync model** code and weights (e.g. `sync_model.pth`, `load_audio`, `audio_process`, `model`, `backbone` from [audio-visual-forensics](https://github.com/cfeng16/audio-visual-forensics))
 
 ## Requirements
 
@@ -87,12 +75,4 @@ The notebook expects:
 
 Exact numbers depend on threshold, train/val/test split, and data sampling; the notebook includes classification report and confusion matrix for reproducibility.
 
-## References
 
-- **Original notebook:** [FakeAVCeleb + AVAD on Kaggle](https://www.kaggle.com/code/ggtejas/fakeavceleb-avad/notebook) — where this code was uploaded and the model was trained
-- FakeAVCeleb: [FakeAVCeleb dataset](https://github.com/FakeAVCeleb/FakeAVCeleb)
-- Audio-visual forensics (AVAD): [cfeng16/audio-visual-forensics](https://github.com/cfeng16/audio-visual-forensics)
-
-## License
-
-See the respective licenses of FakeAVCeleb and the audio-visual-forensics repository when using their data and code.
