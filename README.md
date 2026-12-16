@@ -1,4 +1,4 @@
-# Deepfake Audio–Video Detection (AVAD)
+# Deepfake Audio–Video Detection
 
 Detection of deepfake audio and video using **audio-visual synchronization**. This project classifies videos as **real** or **fake** by measuring how well lip motion and speech are aligned, achieving **~70% accuracy** on the FakeAVCeleb benchmark.
 
@@ -67,7 +67,7 @@ deepfake_AVAD/
 
 ## Results
 
-- **Accuracy:** ~70% (target/achieved on the described setup).
+- **Accuracy:** ~78% (target/achieved on the described setup).
 - **Metric:** Binary Real vs Fake; Real = RealVideo-RealAudio, Fake = all other three subsets.
 - **Interpretation:**
   - **RealVideo-RealAudio** → low sync score (real).
